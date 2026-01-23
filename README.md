@@ -27,8 +27,9 @@ Self-paced progression from Python fundamentals to AI applications.
 | Jan 2026     | Function & modular code                    | ✅       |
 | Jan 2026     | Lists, tuples & basic data structures      | ✅       |
 | Jan 2026     | File I/O & data persistence                | ✅       |
-| Coming Soon  | Classes & OOP basics                       | ✅       |
-| Coming Soon  | Inheritance & advanced OOP                 | ⏳       |
+| Jan 2026     | Classes & OOP basics                       | ✅       |
+| Jan 2026     | Inheritance & advanced OOP                 | ✅       |
+| Coming Soon  | Modules, packages & code organization      | ⏳       |
 
 ### Current Exercises
 - `basics/hello_world.py` → Basic output and input
