@@ -29,7 +29,7 @@ Self-paced progression from Python fundamentals to AI applications.
 | Jan 2026     | File I/O & data persistence                | ✅       |
 | Jan 2026     | Classes & OOP basics                       | ✅       |
 | Jan 2026     | Inheritance & advanced OOP                 | ✅       |
-| Coming Soon  | Modules, packages & code organization      | ⏳       |
+| In progress  | Modules, packages & code organization      | 🔄️       |
 
 ### Current Exercises
 - `basics/hello_world.py` → Basic output and input
