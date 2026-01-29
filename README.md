@@ -35,6 +35,12 @@ Self-paced progression from Python fundamentals to AI applications.
 - `basics/hello_world.py` → Basic output and input
 - `basics/variables_and_types.py` → Variables and data types
 - `basics/conditions.py` → Conditional logic with user input
+- `basics/exercise_while_loop_sum_average.py` → While loop with user input (sum & average)
+- `basics/exercise_functions_modular.py` → Modular functions (area & perimeter)
+- `basics/exercise_list_functions_grades.py` → Lists + functions (grade statistics)
+- `basics/exercise_classes_oop_student.py` → OOP basics (Student class)
+- `basics/exercise_oop_inheritance_student_advanced.py` → OOP inheritance (Person → Student)
+- `basics/exercise_file_io_dictionaries_grades.py` → File I/O + dictionaries (grade persistence)
 
 All commits are incremental and reflect daily learning progress.
 
