@@ -1,6 +1,6 @@
 print("Hello World!")
 print("I'm Enrico Dorta, 34 years old, and I love programming!")
-print("former retail manager, now on the path to becoming an AI Engineer.")
+print("Practicing Python with small scripts.")
 print("Started: January 03 2026")
 print("Target: USI Lugano - Master in Artificial Intelligence")
 

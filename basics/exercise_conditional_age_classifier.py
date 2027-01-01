@@ -6,9 +6,9 @@ age = int(input("Enter your age: "))
 
 print("\nAge classification results:")
 if age >= 30:
-    print("30+: Ideal phase for career transition and advanced studies in AI.")
+    print("30+: Age 30 or older.")
 elif age >= 18:
-    print("18-29: Prime time for technical skills development and entry into tech industry.")
+    print("18-29: Age 18 to 29.")
 else:
     print("Under 18: Ample time to build strong foundations in programming and AI.")
 
