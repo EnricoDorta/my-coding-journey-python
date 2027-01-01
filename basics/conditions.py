@@ -4,10 +4,10 @@
 
 eta = int(input("Quanti anni hai? "))
 if eta >= 30:
-    print("Hai piu di 30 anni - sei nella fase perfetta per cambiare vitae inseguire l'AI!")
+    print("Hai 30 anni o piu.")
 elif eta >= 18:
-    print("Hai tra i 19 e i 29 anni - tempo ideale per studiare e lanciarti nel modo Tech!")
+    print("Hai tra i 18 e i 29 anni.")
 else:
-    print("Sei giovane - hai tutto il tempo per diventare un grande AI Engineer!")
+    print("Hai meno di 18 anni.")
     
 print("\nNon importa l'eta: ogni giorno è buono per iniziare a programmare")
